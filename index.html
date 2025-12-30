@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بركارو</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>بركارو</h1>
+
+<!-- الانضمام أو إنشاء غرفة -->
+<div id="joinForm">
+  <input type="text" id="nameInput" placeholder="اكتب اسمك">
+  <input type="text" id="roomInput" placeholder="ادخل كود الغرفة">
+  <button id="joinBtn">انضم للغرفة</button>
+</div>
+
+<!-- لوحة اللعبة -->
+<div id="gameBoard" style="display:none;">
+  <div id="blueTeam">
+    <h3>الفريق الأزرق - البطاقات: <span id="blueCount"></span></h3>
+    <div id="blueMaster"></div>
+  </div>
+
+  <div id="wordsBoard"></div>
+
+  <div id="redTeam">
+    <h3>الفريق الأحمر - البطاقات: <span id="redCount"></span></h3>
+    <div id="redMaster"></div>
+  </div>
+</div>
+
+<!-- قائمة اللاعبين -->
+<div>
+  <h3>قائمة اللاعبين:</h3>
+  <ul id="playersList"></ul>
+</div>
+
+<!-- زر المايك -->
+<button id="micBtn">ميك مغلق</button>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

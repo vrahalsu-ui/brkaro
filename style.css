@@ -1,0 +1,140 @@
+/* Reset أساسي */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #333;
+}
+
+#joinForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#joinForm input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#joinForm button {
+    padding: 10px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#joinForm button:hover {
+    background-color: #0b7dda;
+}
+
+#gameBoard {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 20px;
+}
+
+#blueTeam, #redTeam {
+    width: 200px;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+}
+
+#blueTeam {
+    background-color: #007bff;
+}
+
+#redTeam {
+    background-color: #e74c3c;
+}
+
+#wordsBoard {
+    display: grid;
+    grid-template-columns: repeat(5, 120px);
+    grid-gap: 10px;
+    justify-content: center;
+    margin: 0 20px;
+}
+
+.wordCard {
+    background-color: #fff;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 2px solid #ccc;
+    transition: transform 0.1s, background-color 0.2s;
+}
+
+.wordCard:hover {
+    transform: scale(1.05);
+    border-color: #888;
+}
+
+#playersList {
+    margin-top: 20px;
+    list-style: none;
+}
+
+#micBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 50px;
+    background-color: #2196F3;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#micBtn:hover {
+    background-color: #0b7dda;
+}
+
+#blueMaster, #redMaster {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 5px;
+    min-height: 60px;
+}
+
+/* السجل لكل فريق */
+#blueTeam ul, #redTeam ul {
+    margin-top: 10px;
+    list-style: none;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#blueTeam ul li {
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+#redTeam ul li {
+    color: #fff;
+    margin-bottom: 5px;
+}
